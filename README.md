@@ -12,16 +12,6 @@ A high-performance C++ information retrieval system built from scratch — hand-
 
 This project implements a full information retrieval pipeline capable of indexing large text corpora and returning ranked, relevant results for arbitrary keyword queries. It is built entirely without STL containers to demonstrate deep understanding of data structure internals, memory management, and algorithmic design.
 
-The engine is inspired by two open-source reference implementations and synthesizes the best ideas from both:
-
-| Feature | [alekhgupta1441](https://github.com/alekhgupta1441/Mini-Search-Engine) | [shag527](https://github.com/shag527/Mini-Search-Engine) | This project |
-|---|---|---|---|
-| Ranking | Okapi BM25 (full) | Max-heap by raw TF | **Okapi BM25** |
-| STL usage | No STL | Uses `std::map` | **No STL** |
-| Data structures | Trie + Posting Lists + Dynamic Array | Trie + Max-heap + Linked List + Map | **All hand-built** |
-| Dataset | Bundled demo (~small) | Wikipedia ~0.7 GB | **Wikipedia ~0.7 GB** |
-| Query highlighting | Yes | No | **Yes (ANSI colour)** |
-| AI query layer | No | No | **GPT-4 rewriting** |
 
 ---
 
@@ -423,4 +413,4 @@ This project is designed as a strong portfolio piece for backend and systems eng
 
 ---
 
-*Prepared by Qiaowen (Quinn) · Northeastern University, M.S. Computer Science · May 2026*
+*Prepared by Qiaowen  · Northeastern University, M.S. Computer Science · May 2026*
