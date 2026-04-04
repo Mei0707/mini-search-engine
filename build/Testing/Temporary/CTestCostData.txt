@@ -1,8 +1,8 @@
-test_integration 10 0.0286437
-test_trie 8 0.0338176
-test_posting_list 8 0.0333548
-test_bm25 6 0.0370552
-test_tokenizer 6 0.04389
-test_dynamic_array 8 0.0286389
-test_query_processor 7 0.0316354
+test_integration 11 0.00153294
+test_trie 9 0.0527304
+test_posting_list 9 0.0243493
+test_bm25 7 0.0317306
+test_tokenizer 7 0.0314786
+test_dynamic_array 9 0.0234555
+test_query_processor 8 0.028222
 ---

@@ -27,6 +27,10 @@ public:
     // Print index statistics.
     void render_stats(uint32_t doc_count, size_t term_count, double avg_dl) const;
 
+    // Print autocomplete suggestions for a prefix.
+    void render_suggestions(const std::string& prefix,
+                            const std::vector<std::pair<std::string, uint32_t>>& suggestions) const;
+
 private:
     bool use_color_;
 

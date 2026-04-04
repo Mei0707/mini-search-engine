@@ -12,6 +12,7 @@
 #include <iostream>
 #include <vector>
 #include <chrono>
+#include <algorithm>
 
 // ── Wikipedia TSV loader ───────────────────────────────────────────────────────
 // Expects tab-separated rows: <title>\t<body>
@@ -64,6 +65,31 @@ static void run_repl(QueryProcessor& processor,
 
         if (line == "/help") {
             renderer.render_help();
+            continue;
+        }
+
+        if (line.substr(0, 8) == "/suggest" && line.size() > 9) {
+            std::string prefix = line.substr(9);
+            while (!prefix.empty() && prefix.front() == ' ') prefix.erase(0, 1);
+
+            Tokenizer tok;
+            auto tokens = tok.tokenize_query(prefix);
+            if (tokens.empty()) { printf("Usage: /suggest <prefix>\n"); continue; }
+
+            std::string normalized_prefix = tokens[tokens.size() - 1].term;
+            std::vector<std::pair<std::string, uint32_t>> suggestions;
+            index.prefix_walk(normalized_prefix, [&](const char* term, const PostingList& posting) {
+                suggestions.push_back({term, static_cast<uint32_t>(posting.length())});
+            });
+
+            std::sort(suggestions.begin(), suggestions.end(),
+                      [](const auto& a, const auto& b) {
+                          if (a.second != b.second) return a.second > b.second;
+                          return a.first < b.first;
+                      });
+            if (suggestions.size() > 5) suggestions.resize(5);
+
+            renderer.render_suggestions(normalized_prefix, suggestions);
             continue;
         }
 

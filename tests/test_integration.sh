@@ -20,7 +20,7 @@ if [[ ! -f "$FIXTURE" ]]; then
 fi
 
 OUTPUT="$(
-  printf '/search information retrieval\n/df retrieval\n/tf retrieval 0\n/exit\n' | \
+  printf '/suggest retr\n/search information retrieval\n/df retrieval\n/tf retrieval 0\n/exit\n' | \
     "$BINARY" --data "$FIXTURE" --top-k 2
 )"
 
@@ -33,6 +33,16 @@ grep -q "Indexed 3 documents" <<<"$OUTPUT" || {
 
 grep -q "Information Retrieval Basics" <<<"$OUTPUT" || {
   echo "Expected search results to include the integration corpus title" >&2
+  exit 1
+}
+
+grep -q 'Suggestions for "retr"' <<<"$OUTPUT" || {
+  echo "Expected autocomplete suggestions for prefix 'retr'" >&2
+  exit 1
+}
+
+grep -q 'retrieval' <<<"$OUTPUT" || {
+  echo "Expected autocomplete to include 'retrieval'" >&2
   exit 1
 }
 

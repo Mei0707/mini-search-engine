@@ -93,6 +93,7 @@ void Renderer::render_df(const std::string& term, uint32_t df, uint32_t n_docs) 
 void Renderer::render_help() const {
     printf("\n%s%sAvailable commands:%s\n", bold(), cyan(), reset());
     printf("  %s/search <query>%s   — ranked BM25 search\n",       green(), reset());
+    printf("  %s/suggest <prefix>%s — autocomplete indexed terms\n", green(), reset());
     printf("  %s/tf <term> <doc_id>%s — term frequency in a doc\n", green(), reset());
     printf("  %s/df <term>%s        — document frequency of a term\n", green(), reset());
     printf("  %s/stats%s            — print index statistics\n",    green(), reset());
@@ -106,4 +107,21 @@ void Renderer::render_stats(uint32_t doc_count, size_t term_count, double avg_dl
     printf("  Documents indexed : %s%u%s\n",           green(), doc_count, reset());
     printf("  Unique terms      : %s%zu%s\n",          green(), term_count, reset());
     printf("  Avg document len  : %s%.1f tokens%s\n\n",green(), avg_dl,    reset());
+}
+
+void Renderer::render_suggestions(
+    const std::string& prefix,
+    const std::vector<std::pair<std::string, uint32_t>>& suggestions) const {
+    if (suggestions.empty()) {
+        printf("No suggestions for \"%s\".\n", prefix.c_str());
+        return;
+    }
+
+    printf("\n%s%sSuggestions for \"%s\":%s\n", bold(), cyan(), prefix.c_str(), reset());
+    for (size_t i = 0; i < suggestions.size(); ++i) {
+        printf("  %s%s%s  %s(df: %u)%s\n",
+               green(), suggestions[i].first.c_str(), reset(),
+               dim(), suggestions[i].second, reset());
+    }
+    printf("\n");
 }
