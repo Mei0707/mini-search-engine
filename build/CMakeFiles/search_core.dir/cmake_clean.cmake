@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/search_core.dir/src/bm25.cpp.o"
   "CMakeFiles/search_core.dir/src/bm25.cpp.o.d"
-  "CMakeFiles/search_core.dir/src/invered_index.cpp.o"
-  "CMakeFiles/search_core.dir/src/invered_index.cpp.o.d"
+  "CMakeFiles/search_core.dir/src/inverted_index.cpp.o"
+  "CMakeFiles/search_core.dir/src/inverted_index.cpp.o.d"
   "CMakeFiles/search_core.dir/src/query_processor.cpp.o"
   "CMakeFiles/search_core.dir/src/query_processor.cpp.o.d"
   "CMakeFiles/search_core.dir/src/renderer.cpp.o"

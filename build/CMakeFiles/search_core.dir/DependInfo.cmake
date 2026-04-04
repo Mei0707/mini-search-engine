@@ -9,7 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/meiqiaowen/Documents/project/mini-search-engine/src/bm25.cpp" "CMakeFiles/search_core.dir/src/bm25.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/bm25.cpp.o.d"
-  "/Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp" "CMakeFiles/search_core.dir/src/invered_index.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/invered_index.cpp.o.d"
+  "/Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp" "CMakeFiles/search_core.dir/src/inverted_index.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/inverted_index.cpp.o.d"
   "/Users/meiqiaowen/Documents/project/mini-search-engine/src/query_processor.cpp" "CMakeFiles/search_core.dir/src/query_processor.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/query_processor.cpp.o.d"
   "/Users/meiqiaowen/Documents/project/mini-search-engine/src/renderer.cpp" "CMakeFiles/search_core.dir/src/renderer.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/renderer.cpp.o.d"
   "/Users/meiqiaowen/Documents/project/mini-search-engine/src/tokenizer.cpp" "CMakeFiles/search_core.dir/src/tokenizer.cpp.o" "gcc" "CMakeFiles/search_core.dir/src/tokenizer.cpp.o.d"

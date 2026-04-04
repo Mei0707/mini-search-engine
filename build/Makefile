@@ -278,29 +278,29 @@ src/bm25.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/bm25.cpp.s
 .PHONY : src/bm25.cpp.s
 
-src/invered_index.o: src/invered_index.cpp.o
-.PHONY : src/invered_index.o
+src/inverted_index.o: src/inverted_index.cpp.o
+.PHONY : src/inverted_index.o
 
 # target to build an object file
-src/invered_index.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/invered_index.cpp.o
-.PHONY : src/invered_index.cpp.o
+src/inverted_index.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/inverted_index.cpp.o
+.PHONY : src/inverted_index.cpp.o
 
-src/invered_index.i: src/invered_index.cpp.i
-.PHONY : src/invered_index.i
+src/inverted_index.i: src/inverted_index.cpp.i
+.PHONY : src/inverted_index.i
 
 # target to preprocess a source file
-src/invered_index.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/invered_index.cpp.i
-.PHONY : src/invered_index.cpp.i
+src/inverted_index.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/inverted_index.cpp.i
+.PHONY : src/inverted_index.cpp.i
 
-src/invered_index.s: src/invered_index.cpp.s
-.PHONY : src/invered_index.s
+src/inverted_index.s: src/inverted_index.cpp.s
+.PHONY : src/inverted_index.s
 
 # target to generate assembly for a file
-src/invered_index.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/invered_index.cpp.s
-.PHONY : src/invered_index.cpp.s
+src/inverted_index.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/search_core.dir/build.make CMakeFiles/search_core.dir/src/inverted_index.cpp.s
+.PHONY : src/inverted_index.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -541,9 +541,9 @@ help:
 	@echo "... src/bm25.o"
 	@echo "... src/bm25.i"
 	@echo "... src/bm25.s"
-	@echo "... src/invered_index.o"
-	@echo "... src/invered_index.i"
-	@echo "... src/invered_index.s"
+	@echo "... src/inverted_index.o"
+	@echo "... src/inverted_index.i"
+	@echo "... src/inverted_index.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

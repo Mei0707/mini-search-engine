@@ -56,6 +56,14 @@ foreach(test_src IN ITEMS
   add_test(NAME ${test_name} COMMAND ${test_name})
 endforeach()
 
+add_test(
+  NAME test_integration
+  COMMAND bash
+          ${CMAKE_SOURCE_DIR}/tests/test_integration.sh
+          $<TARGET_FILE:search_engine>
+          ${CMAKE_SOURCE_DIR}/tests/fixtures/integration_corpus.tsv
+)
+
 # ─── Benchmark ───────────────────────────────────────────────────────────────
 add_executable(benchmark benchmark/bench_main.cpp)
 target_link_libraries(benchmark PRIVATE search_core)

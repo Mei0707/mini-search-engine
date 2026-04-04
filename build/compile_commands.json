@@ -7,9 +7,9 @@
 },
 {
   "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
-  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/invered_index.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp",
-  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp",
-  "output": "CMakeFiles/search_core.dir/src/invered_index.cpp.o"
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/inverted_index.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp",
+  "output": "CMakeFiles/search_core.dir/src/inverted_index.cpp.o"
 },
 {
   "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",

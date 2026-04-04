@@ -86,19 +86,19 @@ CMakeFiles/search_core.dir/src/bm25.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_core.dir/src/bm25.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/meiqiaowen/Documents/project/mini-search-engine/src/bm25.cpp -o CMakeFiles/search_core.dir/src/bm25.cpp.s
 
-CMakeFiles/search_core.dir/src/invered_index.cpp.o: CMakeFiles/search_core.dir/flags.make
-CMakeFiles/search_core.dir/src/invered_index.cpp.o: /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp
-CMakeFiles/search_core.dir/src/invered_index.cpp.o: CMakeFiles/search_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/search_core.dir/src/invered_index.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/search_core.dir/src/invered_index.cpp.o -MF CMakeFiles/search_core.dir/src/invered_index.cpp.o.d -o CMakeFiles/search_core.dir/src/invered_index.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp
+CMakeFiles/search_core.dir/src/inverted_index.cpp.o: CMakeFiles/search_core.dir/flags.make
+CMakeFiles/search_core.dir/src/inverted_index.cpp.o: /Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp
+CMakeFiles/search_core.dir/src/inverted_index.cpp.o: CMakeFiles/search_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/search_core.dir/src/inverted_index.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/search_core.dir/src/inverted_index.cpp.o -MF CMakeFiles/search_core.dir/src/inverted_index.cpp.o.d -o CMakeFiles/search_core.dir/src/inverted_index.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp
 
-CMakeFiles/search_core.dir/src/invered_index.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/search_core.dir/src/invered_index.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp > CMakeFiles/search_core.dir/src/invered_index.cpp.i
+CMakeFiles/search_core.dir/src/inverted_index.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/search_core.dir/src/inverted_index.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp > CMakeFiles/search_core.dir/src/inverted_index.cpp.i
 
-CMakeFiles/search_core.dir/src/invered_index.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_core.dir/src/invered_index.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp -o CMakeFiles/search_core.dir/src/invered_index.cpp.s
+CMakeFiles/search_core.dir/src/inverted_index.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/search_core.dir/src/inverted_index.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/meiqiaowen/Documents/project/mini-search-engine/src/inverted_index.cpp -o CMakeFiles/search_core.dir/src/inverted_index.cpp.s
 
 CMakeFiles/search_core.dir/src/query_processor.cpp.o: CMakeFiles/search_core.dir/flags.make
 CMakeFiles/search_core.dir/src/query_processor.cpp.o: /Users/meiqiaowen/Documents/project/mini-search-engine/src/query_processor.cpp
@@ -145,7 +145,7 @@ CMakeFiles/search_core.dir/src/tokenizer.cpp.s: cmake_force
 # Object files for target search_core
 search_core_OBJECTS = \
 "CMakeFiles/search_core.dir/src/bm25.cpp.o" \
-"CMakeFiles/search_core.dir/src/invered_index.cpp.o" \
+"CMakeFiles/search_core.dir/src/inverted_index.cpp.o" \
 "CMakeFiles/search_core.dir/src/query_processor.cpp.o" \
 "CMakeFiles/search_core.dir/src/renderer.cpp.o" \
 "CMakeFiles/search_core.dir/src/tokenizer.cpp.o"
@@ -154,7 +154,7 @@ search_core_OBJECTS = \
 search_core_EXTERNAL_OBJECTS =
 
 libsearch_core.a: CMakeFiles/search_core.dir/src/bm25.cpp.o
-libsearch_core.a: CMakeFiles/search_core.dir/src/invered_index.cpp.o
+libsearch_core.a: CMakeFiles/search_core.dir/src/inverted_index.cpp.o
 libsearch_core.a: CMakeFiles/search_core.dir/src/query_processor.cpp.o
 libsearch_core.a: CMakeFiles/search_core.dir/src/renderer.cpp.o
 libsearch_core.a: CMakeFiles/search_core.dir/src/tokenizer.cpp.o

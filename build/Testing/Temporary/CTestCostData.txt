@@ -1,0 +1,7 @@
+test_integration 3 0.102609
+test_trie 1 0.291247
+test_posting_list 1 0.261026
+test_bm25 0 0
+test_tokenizer 0 0
+test_dynamic_array 1 0.229786
+---

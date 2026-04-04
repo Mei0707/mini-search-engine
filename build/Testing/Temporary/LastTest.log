@@ -1,0 +1,52 @@
+Start testing: Apr 03 19:55 PDT
+----------------------------------------------------------
+6/6 Testing: test_integration
+6/6 Test: test_integration
+Command: "/bin/bash" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_integration.sh" "/Users/meiqiaowen/Documents/project/mini-search-engine/build/search_engine" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_integration" start time: Apr 03 19:55 PDT
+Output:
+----------------------------------------------------------
+[1m[36m┌─────────────────────────────────────────────┐
+│   Mini Search Engine — BM25 + AI Rewriting  │
+│   Quinn | Northeastern University, M.S. CS   │
+└─────────────────────────────────────────────┘
+[0mLoading corpus from '/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv'…
+  Indexed 3 documents in 0.00 seconds.
+=== Index Stats ===
+  Documents : 3
+  Terms     : 27
+  Avg length: 15.0 tokens
+
+
+Available commands:
+  /search <query>   — ranked BM25 search
+  /tf <term> <doc_id> — term frequency in a doc
+  /df <term>        — document frequency of a term
+  /stats            — print index statistics
+  /help             — show this message
+  /exit             — quit
+
+[36msearch> [0m
+┌─ 2 result(s) ─────────────────────────────────────────────┐
+[1] Information Retrieval Basics  (score: 1.4164)
+    Information retrieval systems rank relevant documents for a user query and return useful search results.
+    Doc ID: 0
+
+[2] BM25 Ranking  (score: 1.0238)
+    BM25 is a ranking function used in search engines and information retrieval systems.
+    Doc ID: 2
+
+  0.01 ms
+[36msearch> [0mDF(retrieval) = 2 / 3 docs  (66.7%)
+[36msearch> [0mTF(retrieval, doc 0) = 3
+[36msearch> [0mGoodbye!
+<end of output>
+Test time =   0.31 sec
+----------------------------------------------------------
+Test Passed.
+"test_integration" end time: Apr 03 19:55 PDT
+"test_integration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 03 19:55 PDT

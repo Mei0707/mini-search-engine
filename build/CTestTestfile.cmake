@@ -14,3 +14,5 @@ add_test(test_tokenizer "/Users/meiqiaowen/Documents/project/mini-search-engine/
 set_tests_properties(test_tokenizer PROPERTIES  _BACKTRACE_TRIPLES "/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;56;add_test;/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;0;")
 add_test(test_dynamic_array "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_dynamic_array")
 set_tests_properties(test_dynamic_array PROPERTIES  _BACKTRACE_TRIPLES "/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;56;add_test;/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;0;")
+add_test(test_integration "bash" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_integration.sh" "/Users/meiqiaowen/Documents/project/mini-search-engine/build/search_engine" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv")
+set_tests_properties(test_integration PROPERTIES  _BACKTRACE_TRIPLES "/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;59;add_test;/Users/meiqiaowen/Documents/project/mini-search-engine/CMakeLists.txt;0;")
