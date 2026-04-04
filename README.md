@@ -88,7 +88,30 @@ mini-search-engine/
 - GCC 10+ or Clang 12+ (C++17)
 - Optional: `libcurl-dev` for GPT-4 query rewriting
 
-### 1. Build
+### 1. Easiest way to run
+
+```bash
+bash scripts/run.sh
+```
+
+That single command:
+- finds `cmake`
+- builds the project if needed
+- launches the search engine with the built-in demo corpus
+
+If you already have a TSV corpus:
+
+```bash
+bash scripts/run.sh --data data/wiki.tsv --limit 5000
+```
+
+You can also pass engine flags through directly:
+
+```bash
+bash scripts/run.sh -- --ai --top-k 5
+```
+
+### 2. Build manually
 
 ```bash
 bash scripts/build.sh Release
@@ -106,7 +129,7 @@ brew install curl
 
 Then rebuild — CMake auto-detects libcurl and defines `HAVE_CURL`.
 
-### 2. Run with the built-in demo corpus
+### 3. Run with the built-in demo corpus
 
 ```bash
 ./build/search_engine
@@ -121,7 +144,7 @@ search> /stats
 search> /exit
 ```
 
-### 3. Index the Wikipedia dataset
+### 4. Index the Wikipedia dataset
 
 ```bash
 # Install Python deps
