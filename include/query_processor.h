@@ -46,7 +46,8 @@ private:
     Tokenizer            tokenizer_;
 
     std::vector<std::string> tokenize_for_search(const std::string& query) const;
-    std::vector<std::string> apply_typo_tolerance(const std::vector<std::string>& terms) const;
+    std::vector<std::string> apply_typo_tolerance(const std::vector<std::string>& terms,
+                                                  std::string* corrected_query = nullptr) const;
     std::string find_typo_correction(const std::string& term) const;
     static size_t damerau_levenshtein_bounded(const std::string& a,
                                               const std::string& b,

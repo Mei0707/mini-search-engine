@@ -41,7 +41,8 @@ std::vector<std::string> QueryProcessor::tokenize_for_search(const std::string& 
     return terms;
 }
 
-std::vector<std::string> QueryProcessor::apply_typo_tolerance(const std::vector<std::string>& terms) const {
+std::vector<std::string> QueryProcessor::apply_typo_tolerance(const std::vector<std::string>& terms,
+                                                              std::string* corrected_query) const {
     std::vector<std::string> resolved = terms;
     bool changed = false;
 
@@ -61,7 +62,7 @@ std::vector<std::string> QueryProcessor::apply_typo_tolerance(const std::vector<
         if (i) suggestion << ' ';
         suggestion << resolved[i];
     }
-    std::cout << "Did you mean: " << suggestion.str() << "?\n";
+    if (corrected_query) *corrected_query = suggestion.str();
     return resolved;
 }
 
@@ -180,10 +181,14 @@ DynamicArray<SearchResult> QueryProcessor::process(const std::string& raw_query)
         }
     }
 
-    auto terms = apply_typo_tolerance(tokenize_for_search(effective_query));
+    std::string corrected_query;
+    auto terms = apply_typo_tolerance(tokenize_for_search(effective_query), &corrected_query);
     if (terms.empty()) {
         std::cout << "No searchable terms found in query.\n";
         return {};
+    }
+    if (!corrected_query.empty()) {
+        std::cout << "Did you mean: \"" << raw_query << "\" -> \"" << corrected_query << "\"?\n";
     }
     return ranker_.search(terms, cfg_.top_k);
 }
