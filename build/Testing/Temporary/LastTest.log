@@ -1,10 +1,10 @@
-Start testing: Apr 03 20:09 PDT
+Start testing: Apr 03 20:17 PDT
 ----------------------------------------------------------
 1/7 Testing: test_trie
 1/7 Test: test_trie
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_trie"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_trie" start time: Apr 03 20:09 PDT
+"test_trie" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === Trie Tests ===
@@ -24,10 +24,10 @@ Output:
 
 13 passed, 0 failed.
 <end of output>
-Test time =   0.48 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"test_trie" end time: Apr 03 20:09 PDT
+"test_trie" end time: Apr 03 20:17 PDT
 "test_trie" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -35,7 +35,7 @@ Test Passed.
 2/7 Test: test_posting_list
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_posting_list"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_posting_list" start time: Apr 03 20:09 PDT
+"test_posting_list" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === PostingList Tests ===
@@ -59,10 +59,10 @@ Output:
 
 17 passed, 0 failed.
 <end of output>
-Test time =   0.24 sec
+Test time =   0.21 sec
 ----------------------------------------------------------
 Test Passed.
-"test_posting_list" end time: Apr 03 20:09 PDT
+"test_posting_list" end time: Apr 03 20:17 PDT
 "test_posting_list" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -70,7 +70,7 @@ Test Passed.
 3/7 Test: test_bm25
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_bm25"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_bm25" start time: Apr 03 20:09 PDT
+"test_bm25" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === BM25 Ranker Tests ===
@@ -84,10 +84,10 @@ Output:
 
 7 passed, 0 failed.
 <end of output>
-Test time =   0.22 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"test_bm25" end time: Apr 03 20:09 PDT
+"test_bm25" end time: Apr 03 20:17 PDT
 "test_bm25" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -95,7 +95,7 @@ Test Passed.
 4/7 Test: test_tokenizer
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_tokenizer"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_tokenizer" start time: Apr 03 20:09 PDT
+"test_tokenizer" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === Tokenizer Tests ===
@@ -123,7 +123,7 @@ Output:
 Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"test_tokenizer" end time: Apr 03 20:09 PDT
+"test_tokenizer" end time: Apr 03 20:17 PDT
 "test_tokenizer" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -131,7 +131,7 @@ Test Passed.
 5/7 Test: test_query_processor
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_query_processor"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_query_processor" start time: Apr 03 20:09 PDT
+"test_query_processor" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === Query Processor Tests ===
@@ -140,14 +140,20 @@ Output:
   PASS  typo query ranks Information Retrieval first
   PASS  exact query returns results
   PASS  exact query still ranks Information Retrieval first
+[Typo correction] "retireval" -> "retrieval"
+  PASS  transposed typo query returns results
+  PASS  transposed typo query ranks Information Retrieval first
+[Typo correction] "retrieva" -> "retrieval"
+  PASS  missing-character typo query returns results
+  PASS  missing-character typo query still finds the retrieval document
   PASS  unrelated query stays empty
 
-5 passed, 0 failed.
+9 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"test_query_processor" end time: Apr 03 20:09 PDT
+"test_query_processor" end time: Apr 03 20:17 PDT
 "test_query_processor" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -155,7 +161,7 @@ Test Passed.
 6/7 Test: test_dynamic_array
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_dynamic_array"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_dynamic_array" start time: Apr 03 20:09 PDT
+"test_dynamic_array" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 === DynamicArray Tests ===
@@ -280,10 +286,10 @@ Output:
 
 118 passed, 0 failed.
 <end of output>
-Test time =   0.21 sec
+Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"test_dynamic_array" end time: Apr 03 20:09 PDT
+"test_dynamic_array" end time: Apr 03 20:17 PDT
 "test_dynamic_array" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -291,7 +297,7 @@ Test Passed.
 7/7 Test: test_integration
 Command: "/bin/bash" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_integration.sh" "/Users/meiqiaowen/Documents/project/mini-search-engine/build/search_engine" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_integration" start time: Apr 03 20:09 PDT
+"test_integration" start time: Apr 03 20:17 PDT
 Output:
 ----------------------------------------------------------
 [1m[36m┌─────────────────────────────────────────────┐
@@ -332,8 +338,8 @@ Available commands:
 Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"test_integration" end time: Apr 03 20:09 PDT
+"test_integration" end time: Apr 03 20:17 PDT
 "test_integration" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Apr 03 20:09 PDT
+End testing: Apr 03 20:17 PDT

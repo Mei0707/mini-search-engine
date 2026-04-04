@@ -68,44 +68,55 @@ std::string QueryProcessor::find_typo_correction(const std::string& term) const 
     std::string best_term;
     size_t best_distance = max_distance + 1;
     uint32_t best_df = 0;
+    bool best_same_initial = false;
 
-    auto consider_prefix = [&](const std::string& prefix) {
-        index_.prefix_walk(prefix, [&](const char* candidate, const PostingList& posting) {
-            std::string candidate_term(candidate);
-            size_t distance = edit_distance_bounded(term, candidate_term, max_distance);
-            if (distance > max_distance) return;
+    index_.prefix_walk("", [&](const char* candidate, const PostingList& posting) {
+        std::string candidate_term(candidate);
+        if (candidate_term == term) {
+            best_term = candidate_term;
+            best_distance = 0;
+            best_df = static_cast<uint32_t>(posting.length());
+            best_same_initial = true;
+            return;
+        }
 
-            uint32_t df = static_cast<uint32_t>(posting.length());
-            bool better = false;
-            if (distance < best_distance) better = true;
-            else if (distance == best_distance && df > best_df) better = true;
-            else if (distance == best_distance && df == best_df &&
-                     (!best_term.empty() && candidate_term < best_term)) better = true;
-            else if (distance == best_distance && df == best_df && best_term.empty()) better = true;
+        if (candidate_term.size() > term.size() + max_distance ||
+            term.size() > candidate_term.size() + max_distance) {
+            return;
+        }
 
-            if (better) {
-                best_distance = distance;
-                best_df = df;
-                best_term = std::move(candidate_term);
-            }
-        });
-    };
+        size_t distance = damerau_levenshtein_bounded(term, candidate_term, max_distance);
+        if (distance > max_distance) return;
 
-    consider_prefix(std::string(1, term[0]));
-    if (best_distance == 0) return best_term;
-    if (term.size() >= 4) consider_prefix(term.substr(0, 2));
+        uint32_t df = static_cast<uint32_t>(posting.length());
+        bool same_initial = !term.empty() && !candidate_term.empty() && term[0] == candidate_term[0];
+
+        bool better = false;
+        if (distance < best_distance) better = true;
+        else if (distance == best_distance && same_initial && !best_same_initial) better = true;
+        else if (distance == best_distance && same_initial == best_same_initial && df > best_df) better = true;
+        else if (distance == best_distance && same_initial == best_same_initial &&
+                 df == best_df && (best_term.empty() || candidate_term < best_term)) better = true;
+
+        if (better) {
+            best_distance = distance;
+            best_df = df;
+            best_same_initial = same_initial;
+            best_term = std::move(candidate_term);
+        }
+    });
 
     return best_distance <= max_distance ? best_term : std::string{};
 }
 
-size_t QueryProcessor::edit_distance_bounded(const std::string& a,
-                                             const std::string& b,
-                                             size_t max_distance) {
+size_t QueryProcessor::damerau_levenshtein_bounded(const std::string& a,
+                                                   const std::string& b,
+                                                   size_t max_distance) {
     const size_t n = a.size();
     const size_t m = b.size();
     if (n > m + max_distance || m > n + max_distance) return max_distance + 1;
 
-    std::vector<size_t> prev(m + 1), cur(m + 1);
+    std::vector<size_t> prev_prev(m + 1), prev(m + 1), cur(m + 1);
     for (size_t j = 0; j <= m; ++j) prev[j] = j;
 
     for (size_t i = 1; i <= n; ++i) {
@@ -116,10 +127,19 @@ size_t QueryProcessor::edit_distance_bounded(const std::string& a,
             size_t deletion = prev[j] + 1;
             size_t insertion = cur[j - 1] + 1;
             size_t substitution = prev[j - 1] + cost;
-            cur[j] = std::min({deletion, insertion, substitution});
+            size_t best = std::min({deletion, insertion, substitution});
+
+            if (i > 1 && j > 1 &&
+                a[i - 1] == b[j - 2] &&
+                a[i - 2] == b[j - 1]) {
+                best = std::min(best, prev_prev[j - 2] + 1);
+            }
+
+            cur[j] = best;
             row_min = std::min(row_min, cur[j]);
         }
         if (row_min > max_distance) return max_distance + 1;
+        prev_prev.swap(prev);
         prev.swap(cur);
     }
 
