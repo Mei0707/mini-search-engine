@@ -5,13 +5,19 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# Compiler-specific optimization flags
+set(RELEASE_OPT_FLAGS "-O3 -DNDEBUG")
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang" AND NOT CMAKE_CXX_COMPILER_ID STREQUAL "AppleClang")
+  set(RELEASE_OPT_FLAGS "${RELEASE_OPT_FLAGS} -march=native")
+endif()
+
 # Build types
 if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 
 set(CMAKE_CXX_FLAGS_DEBUG "-g -O0 -fsanitize=address,undefined")
-set(CMAKE_CXX_FLAGS_RELEASE "-O3 -DNDEBUG -march=native")
+set(CMAKE_CXX_FLAGS_RELEASE "${RELEASE_OPT_FLAGS}")
 
 # Optional: find libcurl for GPT-4 API integration
 find_package(CURL QUIET)

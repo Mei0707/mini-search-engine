@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/bm25.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/bm25.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/bm25.cpp",
+  "output": "CMakeFiles/search_core.dir/src/bm25.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/invered_index.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/invered_index.cpp",
+  "output": "CMakeFiles/search_core.dir/src/invered_index.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/query_processor.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/query_processor.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/query_processor.cpp",
+  "output": "CMakeFiles/search_core.dir/src/query_processor.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/renderer.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/renderer.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/renderer.cpp",
+  "output": "CMakeFiles/search_core.dir/src/renderer.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_core.dir/src/tokenizer.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/tokenizer.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/tokenizer.cpp",
+  "output": "CMakeFiles/search_core.dir/src/tokenizer.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/search_engine.dir/src/main.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/src/main.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/src/main.cpp",
+  "output": "CMakeFiles/search_engine.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/test_trie.dir/tests/test_trie.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_trie.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_trie.cpp",
+  "output": "CMakeFiles/test_trie.dir/tests/test_trie.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/test_posting_list.dir/tests/test_posting_list.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_posting_list.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_posting_list.cpp",
+  "output": "CMakeFiles/test_posting_list.dir/tests/test_posting_list.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/test_bm25.dir/tests/test_bm25.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_bm25.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_bm25.cpp",
+  "output": "CMakeFiles/test_bm25.dir/tests/test_bm25.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/test_tokenizer.dir/tests/test_tokenizer.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_tokenizer.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_tokenizer.cpp",
+  "output": "CMakeFiles/test_tokenizer.dir/tests/test_tokenizer.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/test_dynamic_array.dir/tests/test_dynamic_array.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_dynamic_array.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_dynamic_array.cpp",
+  "output": "CMakeFiles/test_dynamic_array.dir/tests/test_dynamic_array.cpp.o"
+},
+{
+  "directory": "/Users/meiqiaowen/Documents/project/mini-search-engine/build",
+  "command": "/usr/bin/c++ -DHAVE_CURL -I/Users/meiqiaowen/Documents/project/mini-search-engine/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/benchmark.dir/benchmark/bench_main.cpp.o -c /Users/meiqiaowen/Documents/project/mini-search-engine/benchmark/bench_main.cpp",
+  "file": "/Users/meiqiaowen/Documents/project/mini-search-engine/benchmark/bench_main.cpp",
+  "output": "CMakeFiles/benchmark.dir/benchmark/bench_main.cpp.o"
+}
+]
