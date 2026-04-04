@@ -50,14 +50,18 @@ std::vector<std::string> QueryProcessor::apply_typo_tolerance(const std::vector<
 
         std::string corrected = find_typo_correction(resolved[i]);
         if (!corrected.empty() && corrected != resolved[i]) {
-            std::cout << "[Typo correction] \"" << resolved[i]
-                      << "\" -> \"" << corrected << "\"\n";
             resolved[i] = corrected;
             changed = true;
         }
     }
 
     if (!changed) return terms;
+    std::ostringstream suggestion;
+    for (size_t i = 0; i < resolved.size(); ++i) {
+        if (i) suggestion << ' ';
+        suggestion << resolved[i];
+    }
+    std::cout << "Did you mean: " << suggestion.str() << "?\n";
     return resolved;
 }
 
