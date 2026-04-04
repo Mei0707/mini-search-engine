@@ -45,6 +45,16 @@ std::string Tokenizer::stem(const std::string& word) {
     // -er / -ed
     if (n > 4 && w.substr(n-2) == "er")   return w.substr(0, n-2);
     if (n > 4 && w.substr(n-2) == "ed")   return w.substr(0, n-2);
+    // Common plural -es endings: searches -> search, boxes -> box
+    if (n > 4) {
+        std::string tail4 = w.substr(n - 4);
+        if (tail4 == "ches" || tail4 == "shes") return w.substr(0, n - 2);
+    }
+    if (n > 3) {
+        std::string tail3 = w.substr(n - 3);
+        if (tail3 == "xes" || tail3 == "zes" || tail3 == "ses" || tail3 == "oes")
+            return w.substr(0, n - 2);
+    }
     // -s plural (simple)
     if (n > 3 && w.back() == 's' && w[n-2] != 's') return w.substr(0, n-1);
 

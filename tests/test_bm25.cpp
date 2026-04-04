@@ -27,9 +27,9 @@ int main() {
     BM25Ranker ranker(idx);
 
     // ── IDF sanity ────────────────────────────────────────────────────────────
-    // "c++" appears in docs 0 and 2; its IDF should be positive.
-    double idf_cpp = ranker.idf("c");
-    ASSERT(idf_cpp > 0.0, "IDF for term 'c' is positive");
+    // "memory" appears in docs 0 and 2; its IDF should be positive.
+    double idf_memory = ranker.idf("memory");
+    ASSERT(idf_memory > 0.0, "IDF for term 'memory' is positive");
 
     // A term not in the index should have IDF 0.
     double idf_missing = ranker.idf("zzz_missing_zzz");

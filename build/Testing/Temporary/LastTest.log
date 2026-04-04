@@ -1,10 +1,273 @@
-Start testing: Apr 03 19:55 PDT
+Start testing: Apr 03 19:58 PDT
 ----------------------------------------------------------
+1/6 Testing: test_trie
+1/6 Test: test_trie
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_trie"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_trie" start time: Apr 03 19:58 PDT
+Output:
+----------------------------------------------------------
+=== Trie Tests ===
+  PASS  find existing term
+  PASS  find second term
+  PASS  find missing term returns null
+  PASS  prefix without leaf returns null
+  PASS  term count after 2 distinct terms
+  PASS  cat posting list exists
+  PASS  posting list has 2 entries (2 docs)
+  PASS  first posting: doc 0, freq 1
+  PASS  second posting: doc 1, freq 2
+  PASS  iterator exhausted after 2 entries
+  PASS  prefix_walk 'app' finds 2 terms (apple, apply)
+  PASS  prefix_walk 'ap' finds 3 terms
+  PASS  prefix_walk 'z' finds nothing
+
+13 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_trie" end time: Apr 03 19:58 PDT
+"test_trie" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: test_posting_list
+2/6 Test: test_posting_list
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_posting_list"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_posting_list" start time: Apr 03 19:58 PDT
+Output:
+----------------------------------------------------------
+=== PostingList Tests ===
+  PASS  3 distinct documents
+  PASS  doc 0, freq 1
+  PASS  doc 1, freq 1
+  PASS  doc 2, freq 2 (two insertions)
+  PASS  iterator exhausted
+  PASS  delta: first doc_id = 0
+  PASS  delta: second doc_id = 100
+  PASS  delta: third doc_id = 500
+  PASS  delta: fourth doc_id = 501
+  PASS  doc 0 entry exists
+  PASS  doc 0 freq = 3
+  PASS  doc 0 has 3 positions
+  PASS  position[0] = 5
+  PASS  position[1] = 15
+  PASS  position[2] = 25
+  PASS  single entry length = 1
+  PASS  single entry doc_id = 42
+
+17 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_posting_list" end time: Apr 03 19:58 PDT
+"test_posting_list" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: test_bm25
+3/6 Test: test_bm25
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_bm25"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_bm25" start time: Apr 03 19:58 PDT
+Output:
+----------------------------------------------------------
+=== BM25 Ranker Tests ===
+  PASS  IDF for term 'memory' is positive
+  PASS  IDF for missing term is 0
+  PASS  search returns at least one result
+  PASS  BM25 Algorithm doc appears in top-3 for 'bm25 search rank'
+  PASS  results are in descending score order
+  PASS  empty query returns no results
+  PASS  top-2 search returns at most 2 results
+
+7 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_bm25" end time: Apr 03 19:58 PDT
+"test_bm25" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: test_tokenizer
+4/6 Test: test_tokenizer
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_tokenizer"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_tokenizer" start time: Apr 03 19:58 PDT
+Output:
+----------------------------------------------------------
+=== Tokenizer Tests ===
+  PASS  tokenize finds 'hello'
+  PASS  tokenize finds 'world'
+  PASS  stop word 'the' is removed
+  PASS  stem: running → runn
+  PASS  stem: indexed → index
+  PASS  stem: quickly → quick
+  PASS  stem: searches → search (plural -s)
+  PASS  stem: short word unchanged
+  PASS  is_stop_word: the
+  PASS  is_stop_word: and
+  PASS  is_stop_word: trie is NOT a stop word
+  PASS  is_stop_word: bm25 is NOT a stop word
+  PASS  tokenize_query keeps stop word 'the'
+  PASS  three tokens found
+  PASS  apple starts at 0
+  PASS  banana starts at 6
+  PASS  cherry starts at 13
+  PASS  hyphenated term 'well-known' tokenized
+
+18 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_tokenizer" end time: Apr 03 19:58 PDT
+"test_tokenizer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: test_dynamic_array
+5/6 Test: test_dynamic_array
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_dynamic_array"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_dynamic_array" start time: Apr 03 19:58 PDT
+Output:
+----------------------------------------------------------
+=== DynamicArray Tests ===
+  PASS  new array is empty
+  PASS  new array size = 0
+  PASS  size = 3 after 3 push_backs
+  PASS  arr[0] = 1
+  PASS  arr[1] = 2
+  PASS  arr[2] = 3
+  PASS  100 elements pushed
+  PASS  capacity >= 100
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  element value preserved after resize
+  PASS  size = 9 after pop
+  PASS  back = 8 after pop
+  PASS  emplace_back: first pair correct
+  PASS  emplace_back: second pair correct
+  PASS  at() throws out_of_range for bad index
+  PASS  range-for sum = 0+2+4+6+8 = 20
+  PASS  move ctor: b has 2 elements
+  PASS  move ctor: a is empty after move
+  PASS  clear: array is empty
+  PASS  push after clear works
+
+118 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_dynamic_array" end time: Apr 03 19:58 PDT
+"test_dynamic_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
 6/6 Testing: test_integration
 6/6 Test: test_integration
 Command: "/bin/bash" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_integration.sh" "/Users/meiqiaowen/Documents/project/mini-search-engine/build/search_engine" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_integration" start time: Apr 03 19:55 PDT
+"test_integration" start time: Apr 03 19:58 PDT
 Output:
 ----------------------------------------------------------
 [1m[36m┌─────────────────────────────────────────────┐
@@ -42,11 +305,11 @@ Available commands:
 [36msearch> [0mTF(retrieval, doc 0) = 3
 [36msearch> [0mGoodbye!
 <end of output>
-Test time =   0.31 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"test_integration" end time: Apr 03 19:55 PDT
+"test_integration" end time: Apr 03 19:58 PDT
 "test_integration" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Apr 03 19:55 PDT
+End testing: Apr 03 19:58 PDT
