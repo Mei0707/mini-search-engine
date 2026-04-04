@@ -59,6 +59,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/test_posting_list.dir/DependInfo.cmake"
   "CMakeFiles/test_bm25.dir/DependInfo.cmake"
   "CMakeFiles/test_tokenizer.dir/DependInfo.cmake"
+  "CMakeFiles/test_query_processor.dir/DependInfo.cmake"
   "CMakeFiles/test_dynamic_array.dir/DependInfo.cmake"
   "CMakeFiles/benchmark.dir/DependInfo.cmake"
   )

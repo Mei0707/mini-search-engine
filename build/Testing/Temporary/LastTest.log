@@ -1,10 +1,10 @@
-Start testing: Apr 03 19:58 PDT
+Start testing: Apr 03 20:09 PDT
 ----------------------------------------------------------
-1/6 Testing: test_trie
-1/6 Test: test_trie
+1/7 Testing: test_trie
+1/7 Test: test_trie
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_trie"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_trie" start time: Apr 03 19:58 PDT
+"test_trie" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 === Trie Tests ===
@@ -24,18 +24,18 @@ Output:
 
 13 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.48 sec
 ----------------------------------------------------------
 Test Passed.
-"test_trie" end time: Apr 03 19:58 PDT
+"test_trie" end time: Apr 03 20:09 PDT
 "test_trie" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/6 Testing: test_posting_list
-2/6 Test: test_posting_list
+2/7 Testing: test_posting_list
+2/7 Test: test_posting_list
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_posting_list"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_posting_list" start time: Apr 03 19:58 PDT
+"test_posting_list" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 === PostingList Tests ===
@@ -59,18 +59,18 @@ Output:
 
 17 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"test_posting_list" end time: Apr 03 19:58 PDT
+"test_posting_list" end time: Apr 03 20:09 PDT
 "test_posting_list" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/6 Testing: test_bm25
-3/6 Test: test_bm25
+3/7 Testing: test_bm25
+3/7 Test: test_bm25
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_bm25"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_bm25" start time: Apr 03 19:58 PDT
+"test_bm25" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 === BM25 Ranker Tests ===
@@ -84,18 +84,18 @@ Output:
 
 7 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"test_bm25" end time: Apr 03 19:58 PDT
+"test_bm25" end time: Apr 03 20:09 PDT
 "test_bm25" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/6 Testing: test_tokenizer
-4/6 Test: test_tokenizer
+4/7 Testing: test_tokenizer
+4/7 Test: test_tokenizer
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_tokenizer"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_tokenizer" start time: Apr 03 19:58 PDT
+"test_tokenizer" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 === Tokenizer Tests ===
@@ -120,18 +120,42 @@ Output:
 
 18 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"test_tokenizer" end time: Apr 03 19:58 PDT
+"test_tokenizer" end time: Apr 03 20:09 PDT
 "test_tokenizer" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/6 Testing: test_dynamic_array
-5/6 Test: test_dynamic_array
+5/7 Testing: test_query_processor
+5/7 Test: test_query_processor
+Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_query_processor"
+Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
+"test_query_processor" start time: Apr 03 20:09 PDT
+Output:
+----------------------------------------------------------
+=== Query Processor Tests ===
+[Typo correction] "retrievl" -> "retrieval"
+  PASS  typo query returns results
+  PASS  typo query ranks Information Retrieval first
+  PASS  exact query returns results
+  PASS  exact query still ranks Information Retrieval first
+  PASS  unrelated query stays empty
+
+5 passed, 0 failed.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_query_processor" end time: Apr 03 20:09 PDT
+"test_query_processor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: test_dynamic_array
+6/7 Test: test_dynamic_array
 Command: "/Users/meiqiaowen/Documents/project/mini-search-engine/build/test_dynamic_array"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_dynamic_array" start time: Apr 03 19:58 PDT
+"test_dynamic_array" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 === DynamicArray Tests ===
@@ -256,18 +280,18 @@ Output:
 
 118 passed, 0 failed.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.21 sec
 ----------------------------------------------------------
 Test Passed.
-"test_dynamic_array" end time: Apr 03 19:58 PDT
+"test_dynamic_array" end time: Apr 03 20:09 PDT
 "test_dynamic_array" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/6 Testing: test_integration
-6/6 Test: test_integration
+7/7 Testing: test_integration
+7/7 Test: test_integration
 Command: "/bin/bash" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/test_integration.sh" "/Users/meiqiaowen/Documents/project/mini-search-engine/build/search_engine" "/Users/meiqiaowen/Documents/project/mini-search-engine/tests/fixtures/integration_corpus.tsv"
 Directory: /Users/meiqiaowen/Documents/project/mini-search-engine/build
-"test_integration" start time: Apr 03 19:58 PDT
+"test_integration" start time: Apr 03 20:09 PDT
 Output:
 ----------------------------------------------------------
 [1m[36m┌─────────────────────────────────────────────┐
@@ -305,11 +329,11 @@ Available commands:
 [36msearch> [0mTF(retrieval, doc 0) = 3
 [36msearch> [0mGoodbye!
 <end of output>
-Test time =   0.02 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"test_integration" end time: Apr 03 19:58 PDT
+"test_integration" end time: Apr 03 20:09 PDT
 "test_integration" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Apr 03 19:58 PDT
+End testing: Apr 03 20:09 PDT

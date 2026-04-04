@@ -46,6 +46,11 @@ private:
     Tokenizer            tokenizer_;
 
     std::vector<std::string> tokenize_for_search(const std::string& query) const;
+    std::vector<std::string> apply_typo_tolerance(const std::vector<std::string>& terms) const;
+    std::string find_typo_correction(const std::string& term) const;
+    static size_t edit_distance_bounded(const std::string& a,
+                                        const std::string& b,
+                                        size_t max_distance);
 
 #ifdef HAVE_CURL
     std::string call_openai(const std::string& prompt) const;

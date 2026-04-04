@@ -4,6 +4,7 @@
 #include "dynamic_array.h"
 #include <string>
 #include <cstdint>
+#include <functional>
 
 // ── Document ──────────────────────────────────────────────────────────────────
 struct Document {
@@ -39,6 +40,12 @@ public:
 
     // Term-level stats
     uint32_t document_frequency(const std::string& term) const;
+
+    // Visit terms that start with a prefix. Useful for autocomplete / typo recovery.
+    void prefix_walk(const std::string& prefix,
+                     const std::function<void(const char*, const PostingList&)>& cb) const {
+        trie_.prefix_walk(prefix.c_str(), cb);
+    }
 
     // Print index stats to stdout
     void print_stats() const;

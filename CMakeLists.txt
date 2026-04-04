@@ -49,6 +49,7 @@ foreach(test_src IN ITEMS
     tests/test_posting_list.cpp
     tests/test_bm25.cpp
     tests/test_tokenizer.cpp
+    tests/test_query_processor.cpp
     tests/test_dynamic_array.cpp)
   get_filename_component(test_name ${test_src} NAME_WE)
   add_executable(${test_name} ${test_src})

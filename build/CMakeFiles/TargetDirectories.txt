@@ -4,6 +4,7 @@
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test_posting_list.dir
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test_bm25.dir
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test_tokenizer.dir
+/Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test_query_processor.dir
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test_dynamic_array.dir
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/benchmark.dir
 /Users/meiqiaowen/Documents/project/mini-search-engine/build/CMakeFiles/test.dir

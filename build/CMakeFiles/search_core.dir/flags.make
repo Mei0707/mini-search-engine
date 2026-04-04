@@ -6,7 +6,5 @@ CXX_DEFINES = -DHAVE_CURL
 
 CXX_INCLUDES = -I/Users/meiqiaowen/Documents/project/mini-search-engine/include
 
-CXX_FLAGSarm64 = -O3 -DNDEBUG -std=c++17 -arch arm64
-
-CXX_FLAGS = -O3 -DNDEBUG -std=c++17 -arch arm64
+CXX_FLAGS = -O3 -DNDEBUG -std=c++17
 

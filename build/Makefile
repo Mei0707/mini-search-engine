@@ -205,6 +205,19 @@ test_tokenizer/fast:
 .PHONY : test_tokenizer/fast
 
 #=============================================================================
+# Target rules for targets named test_query_processor
+
+# Build rule for target.
+test_query_processor: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_query_processor
+.PHONY : test_query_processor
+
+# fast build rule for target.
+test_query_processor/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_query_processor.dir/build.make CMakeFiles/test_query_processor.dir/build
+.PHONY : test_query_processor/fast
+
+#=============================================================================
 # Target rules for targets named test_dynamic_array
 
 # Build rule for target.
@@ -470,6 +483,30 @@ tests/test_posting_list.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_posting_list.dir/build.make CMakeFiles/test_posting_list.dir/tests/test_posting_list.cpp.s
 .PHONY : tests/test_posting_list.cpp.s
 
+tests/test_query_processor.o: tests/test_query_processor.cpp.o
+.PHONY : tests/test_query_processor.o
+
+# target to build an object file
+tests/test_query_processor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_query_processor.dir/build.make CMakeFiles/test_query_processor.dir/tests/test_query_processor.cpp.o
+.PHONY : tests/test_query_processor.cpp.o
+
+tests/test_query_processor.i: tests/test_query_processor.cpp.i
+.PHONY : tests/test_query_processor.i
+
+# target to preprocess a source file
+tests/test_query_processor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_query_processor.dir/build.make CMakeFiles/test_query_processor.dir/tests/test_query_processor.cpp.i
+.PHONY : tests/test_query_processor.cpp.i
+
+tests/test_query_processor.s: tests/test_query_processor.cpp.s
+.PHONY : tests/test_query_processor.s
+
+# target to generate assembly for a file
+tests/test_query_processor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_query_processor.dir/build.make CMakeFiles/test_query_processor.dir/tests/test_query_processor.cpp.s
+.PHONY : tests/test_query_processor.cpp.s
+
 tests/test_tokenizer.o: tests/test_tokenizer.cpp.o
 .PHONY : tests/test_tokenizer.o
 
@@ -533,6 +570,7 @@ help:
 	@echo "... test_bm25"
 	@echo "... test_dynamic_array"
 	@echo "... test_posting_list"
+	@echo "... test_query_processor"
 	@echo "... test_tokenizer"
 	@echo "... test_trie"
 	@echo "... benchmark/bench_main.o"
@@ -565,6 +603,9 @@ help:
 	@echo "... tests/test_posting_list.o"
 	@echo "... tests/test_posting_list.i"
 	@echo "... tests/test_posting_list.s"
+	@echo "... tests/test_query_processor.o"
+	@echo "... tests/test_query_processor.i"
+	@echo "... tests/test_query_processor.s"
 	@echo "... tests/test_tokenizer.o"
 	@echo "... tests/test_tokenizer.i"
 	@echo "... tests/test_tokenizer.s"
